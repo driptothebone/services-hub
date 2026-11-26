@@ -1,0 +1,40 @@
+{
+  "name": "services-hub-local-signed-app",
+  "output": ".bounded-output/Services Hub.app",
+  "command": [
+    "bash",
+    "build.sh"
+  ],
+  "verify": [
+    [
+      "codesign",
+      "--verify",
+      "--deep",
+      "--strict",
+      "{artifact}"
+    ]
+  ],
+  "toolchain": [
+    [
+      "xcodebuild",
+      "-version"
+    ],
+    [
+      "xcrun",
+      "--sdk",
+      "macosx",
+      "--show-sdk-version"
+    ],
+    [
+      "swift",
+      "--version"
+    ]
+  ],
+  "set_environment": {
+    "SERVICES_HUB_OUTPUT_ROOT": "{repo}/.bounded-output"
+  },
+  "reserve_gib": 4,
+  "environment": [
+    "SDKROOT"
+  ]
+}

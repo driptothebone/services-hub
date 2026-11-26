@@ -1,0 +1,55 @@
+name: Services Hub CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  macos:
+    name: Services Hub full test suite
+    runs-on: macos-15
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+      - name: Show tool versions
+        shell: bash
+        run: |
+          xcodebuild -version
+          swift --version
+          python3 --version
+      - name: Test shipped Python scripts
+        shell: bash
+        run: |
+          python3 -m unittest discover -s scripts/tests -v
+      - name: Build the macOS app
+        shell: bash
+        run: |
+          xcodebuild -project 'Services Hub.xcodeproj' -scheme 'Services Hub' \
+            -configuration Debug -derivedDataPath .ci-derived-data \
+            ARCHS=arm64 ONLY_ACTIVE_ARCH=YES CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= build
+          test -d .ci-derived-data/Build/Products/Debug/ServicesHub.app
+      - name: Test service wiring
+        shell: bash
+        run: |
+          python3 Tests/test_cooperative_wiring.py
+      - name: Run the cooperative fixture suite
+        shell: bash
+        run: |
+          bash scripts/test-cooperative.sh

@@ -1,0 +1,14 @@
+[
+  {"pid": 101, "comm": "python3", "cmdline": ["python3", "-m", "http.server", "8080"], "exe": "/usr/bin/python3.12",
+   "cgroup": "0::/user.slice/user-UID.slice/session-2.scope", "fds": [1001, 1002, 1009]},
+  {"pid": 102, "comm": "telegram-bot-ap", "cmdline": ["/opt/tg/telegram-bot-api", "--local", "--http-port=8081"], "exe": "/opt/tg/telegram-bot-api",
+   "cgroup": "0::/user.slice/user-UID.slice/user@UID.service/app.slice/tg-bot.service", "fds": [1003]},
+  {"pid": 103, "comm": "node", "cmdline": ["node", "server.js"], "exe": "/usr/bin/node",
+   "cgroup": "0::/user.slice/user-UID.slice/user@UID.service/app.slice/dashboards.service", "fds": [1004]},
+  {"pid": 104, "comm": "pipewire", "cmdline": ["/usr/bin/pipewire"], "exe": "/usr/bin/pipewire",
+   "cgroup": "0::/user.slice/user-UID.slice/user@UID.service/session.slice/pipewire.service", "fds": [1005]},
+  {"pid": 105, "comm": "postgres", "cmdline": ["/usr/lib/postgresql/16/bin/postgres", "-D", "/srv/db"], "exe": "/usr/lib/postgresql/16/bin/postgres",
+   "cgroup": "0::/user.slice/user-UID.slice/session-2.scope", "fds": [1006, 1007]},
+  {"pid": 107, "comm": "uvicorn", "cmdline": ["/srv/app/venv/bin/python", "/srv/app/venv/bin/uvicorn"], "exe": "/usr/bin/python3.12",
+   "cgroup": "0::/user.slice/user-UID.slice/session-2.scope", "fds": [1011, 1010]}
+]

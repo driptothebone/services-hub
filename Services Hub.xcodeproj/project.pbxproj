@@ -1,0 +1,931 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		F11F00000000000000000001 = { isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		F11F00000000000000000002 = { isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = "fr.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		F11F00000000000000000003 = { isa = PBXVariantGroup; children = (F11F00000000000000000001, F11F00000000000000000002, ); name = Localizable.strings; sourceTree = "<group>"; };
+		F11F00000000000000000004 = { isa = PBXGroup; children = (F11F00000000000000000003, ); path = Localizations; sourceTree = "<group>"; };
+		F11F00000000000000000005 = { isa = PBXBuildFile; fileRef = F11F00000000000000000003; };
+		F11F00000000000000000006 = { isa = PBXBuildFile; fileRef = F11F00000000000000000003; };
+
+		7E7E00000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "AppearanceSettingsSection.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000002 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000001; };
+		7E7E00000000000000000003 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "CRTPalette.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000004 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000003; };
+		7E7E00000000000000000005 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "CRTRaster.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000006 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000005; };
+		7E7E00000000000000000007 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Controls.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000008 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000007; };
+		7E7E00000000000000000029 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "RetroMenuPresentation.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000002A = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000029; };
+		7E7E00000000000000000009 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "PixelFont.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000000A = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000009; };
+		7E7E0000000000000000000B = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "RetroTitlePixels.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000000C = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000000B; };
+		7E7E0000000000000000000D = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Sections.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000000E = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000000D; };
+		7E7E0000000000000000000F = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "StatusStyles.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000010 = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000000F; };
+		7E7E00000000000000000011 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ThemeRoot.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000012 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000011; };
+		7E7E00000000000000000013 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ThemedStyles.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000014 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000013; };
+		7E7E00000000000000000027 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "PanelChrome.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000028 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000027; };
+		7E7E00000000000000000015 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "TicToolsBrand.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000016 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000015; };
+		7E7E00000000000000000017 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "TicToolsIcon.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000018 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000017; };
+		7E7E00000000000000000019 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "TicToolsLogo.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000001A = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000019; };
+		7E7E0000000000000000001B = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "TicToolsTheme.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000001C = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000001B; };
+		7E7E0000000000000000001D = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "VisualTheme.swift"; sourceTree = "<group>"; };
+		7E7E0000000000000000001E = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000001D; };
+		7E7E0000000000000000001F = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Wordmark.swift"; sourceTree = "<group>"; };
+		7E7E00000000000000000020 = { isa = PBXBuildFile; fileRef = 7E7E0000000000000000001F; };
+		7E7E00000000000000000021 = { isa = PBXFileReference; lastKnownFileType = file; path = "PressStart2P-Regular.ttf"; sourceTree = "<group>"; };
+		7E7E00000000000000000022 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000021; };
+		7E7E00000000000000000023 = { isa = PBXFileReference; lastKnownFileType = text; path = "PressStart2P-OFL.txt"; sourceTree = "<group>"; };
+		7E7E00000000000000000024 = { isa = PBXBuildFile; fileRef = 7E7E00000000000000000023; };
+		7E7E00000000000000000025 = { isa = PBXGroup; children = (7E7E00000000000000000021, 7E7E00000000000000000023, ); path = Resources; sourceTree = "<group>"; };
+		7E7E00000000000000000026 = { isa = PBXGroup; children = (7E7E00000000000000000001, 7E7E00000000000000000003, 7E7E00000000000000000005, 7E7E00000000000000000007, 7E7E00000000000000000029, 7E7E00000000000000000009, 7E7E0000000000000000000B, 7E7E0000000000000000000D, 7E7E0000000000000000000F, 7E7E00000000000000000011, 7E7E00000000000000000013, 7E7E00000000000000000015, 7E7E00000000000000000017, 7E7E00000000000000000019, 7E7E0000000000000000001B, 7E7E0000000000000000001D, 7E7E0000000000000000001F, 7E7E00000000000000000025, 7E7E00000000000000000027, ); path = "Sources/TicToolsTheme"; name = TicToolsTheme; sourceTree = "<group>"; };
+		C11C00000000000000000008 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ControlMainActorBridge.swift"; sourceTree = "<group>"; };
+		C11C0000000000000000001A = { isa = PBXBuildFile; fileRef = C11C00000000000000000008; };
+		C11C00000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ControlProtocol.swift"; sourceTree = "<group>"; };
+		C11C00000000000000000015 = { isa = PBXBuildFile; fileRef = C11C00000000000000000001; };
+		C11C00000000000000000002 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ControlSocket.swift"; sourceTree = "<group>"; };
+		C11C00000000000000000016 = { isa = PBXBuildFile; fileRef = C11C00000000000000000002; };
+		C11C00000000000000000003 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ControlSocketServer.swift"; sourceTree = "<group>"; };
+		C11C00000000000000000017 = { isa = PBXBuildFile; fileRef = C11C00000000000000000003; };
+		C11C00000000000000000004 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ControlSnapshot.swift"; sourceTree = "<group>"; };
+		C11C00000000000000000018 = { isa = PBXBuildFile; fileRef = C11C00000000000000000004; };
+		C11C00000000000000000005 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ServicesHubCommandHandler.swift"; sourceTree = "<group>"; };
+		C11C00000000000000000019 = { isa = PBXBuildFile; fileRef = C11C00000000000000000005; };
+		C11C00000000000000000006 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Sources/ServicesHubCLI/main.swift"; sourceTree = SOURCE_ROOT; };
+		C11C00000000000000000007 = { isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "services-hub"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C11C0000000000000000001F = { isa = PBXBuildFile; fileRef = C11C00000000000000000001; };
+		C11C00000000000000000020 = { isa = PBXBuildFile; fileRef = C11C00000000000000000002; };
+		C11C00000000000000000021 = { isa = PBXBuildFile; fileRef = C11C00000000000000000006; };
+		C11C00000000000000000022 = { isa = PBXBuildFile; fileRef = AA868FEDD559129B66D86292; };
+		C11C00000000000000000023 = { isa = PBXBuildFile; fileRef = F0F0F0F0F0F0F0F0F0F0FA05; };
+		C11C00000000000000000024 = { isa = PBXBuildFile; fileRef = C11C00000000000000000007; settings = { ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		C11C00000000000000000029 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (C11C0000000000000000001F, C11C00000000000000000020, C11C00000000000000000021, C11C00000000000000000022, C11C00000000000000000023, 31C100000000000000000003, ); runOnlyForDeploymentPostprocessing = 0; };
+		C11C0000000000000000002A = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		C11C0000000000000000002B = { isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = "Contents/Helpers"; dstSubfolderSpec = 1; files = (C11C00000000000000000024, ); name = "Embed Read-only CLI"; runOnlyForDeploymentPostprocessing = 0; };
+		C11C0000000000000000002C = { isa = PBXContainerItemProxy; containerPortal = 46F86FAA6BBF9AC94A7E4595; proxyType = 1; remoteGlobalIDString = C11C00000000000000000033; remoteInfo = "services-hub"; };
+		C11C0000000000000000002D = { isa = PBXTargetDependency; target = C11C00000000000000000033; targetProxy = C11C0000000000000000002C; };
+		C11C0000000000000000002E = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "services-hub"; PRODUCT_MODULE_NAME = ServicesHubCLI; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing"; "CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing"; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; DEVELOPMENT_TEAM = ""; MACOSX_DEPLOYMENT_TARGET = "14.0"; ARCHS = "arm64 x86_64"; SDKROOT = macosx; SWIFT_VERSION = "5.0"; SKIP_INSTALL = YES; }; name = Debug; };
+		C11C0000000000000000002F = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = "services-hub"; PRODUCT_MODULE_NAME = ServicesHubCLI; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing"; "CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing"; CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO; DEVELOPMENT_TEAM = ""; MACOSX_DEPLOYMENT_TARGET = "14.0"; ARCHS = "arm64 x86_64"; SDKROOT = macosx; SWIFT_VERSION = "5.0"; SKIP_INSTALL = YES; }; name = Release; };
+		C11C00000000000000000030 = { isa = XCConfigurationList; buildConfigurations = (C11C0000000000000000002E, C11C0000000000000000002F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C11C00000000000000000033 = { isa = PBXNativeTarget; buildConfigurationList = C11C00000000000000000030; buildPhases = (C11C00000000000000000029, C11C0000000000000000002A, ); buildRules = (); dependencies = (); name = "services-hub"; productName = "services-hub"; productReference = C11C00000000000000000007; productType = "com.apple.product-type.tool"; };
+		255E8A08F5ABFB2B90A64888 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Diagnostics.swift";
+			sourceTree = "<group>";
+		};
+		21F34D5102F0C1F588ED36A2 = {
+			isa = PBXBuildFile;
+			fileRef = 255E8A08F5ABFB2B90A64888;
+		};
+		AA868FEDD559129B66D86292 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Paths.swift";
+			sourceTree = "<group>";
+		};
+		5E5E00000000000000000001 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceCuration.swift";
+			sourceTree = "<group>";
+		};
+		5E5E00000000000000000003 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "RowActionMenu.swift";
+			sourceTree = "<group>";
+		};
+		5E5E00000000000000000005 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "MenuBarIcon.swift";
+			sourceTree = "<group>";
+		};
+		5E5E00000000000000000007 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "MenuBarPanelCoordinator.swift";
+			sourceTree = "<group>";
+		};
+		5E5E00000000000000000009 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "AppPresence.swift";
+			sourceTree = "<group>";
+		};
+		5E5E0000000000000000000D = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ServiceBrowserAddress.swift"; sourceTree = "<group>"; };
+		5E5E0000000000000000000E = { isa = PBXBuildFile; fileRef = 5E5E0000000000000000000D; };
+		5E5E0000000000000000000B = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "HealthProbeSchedule.swift";
+			sourceTree = "<group>";
+		};
+		D15C0E000000000000000001 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceDiscovery.swift";
+			sourceTree = "<group>";
+		};
+		D15C0E000000000000000002 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesHubDiscoveryBridge.swift";
+			sourceTree = "<group>";
+		};
+		D15C0E000000000000000004 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceDiscoverySheet.swift";
+			sourceTree = "<group>";
+		};
+		D15C0E000000000000000003 = {
+			isa = PBXFileReference;
+			explicitFileType = "compiled.mach-o.executable";
+			includeInIndex = 0;
+			path = ServicesHubDiscoveryBridge;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		D648194D792F036F5AB32FAD = {
+			isa = PBXBuildFile;
+			fileRef = AA868FEDD559129B66D86292;
+		};
+		D15C0E000000000000000011 = { isa = PBXBuildFile; fileRef = D15C0E000000000000000001; };
+		5E5E0000000000000000000C = { isa = PBXBuildFile; fileRef = 5E5E0000000000000000000B; };
+		5E5E0000000000000000000F = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "HealthProbeHold.swift"; sourceTree = "<group>"; };
+		5E5E00000000000000000010 = { isa = PBXBuildFile; fileRef = 5E5E0000000000000000000F; };
+		5E5E00000000000000000011 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ProcessSnapshot.swift"; sourceTree = "<group>"; };
+		5E5E00000000000000000012 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000011; };
+		5E5E00000000000000000013 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "HermesGatewayState.swift"; sourceTree = "<group>"; };
+		5E5E00000000000000000014 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000013; };
+		28A100000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "ServiceSections.swift"; sourceTree = "<group>"; };
+		28A100000000000000000002 = { isa = PBXBuildFile; fileRef = 28A100000000000000000001; };
+		28A100000000000000000003 = { isa = PBXBuildFile; fileRef = 28A100000000000000000001; };
+		28A100000000000000000004 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "WebPageProbe.swift"; sourceTree = "<group>"; };
+		28A100000000000000000005 = { isa = PBXBuildFile; fileRef = 28A100000000000000000004; };
+		28A100000000000000000006 = { isa = PBXBuildFile; fileRef = 28A100000000000000000004; };
+		28A100000000000000000007 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "RefreshCoordinator.swift"; sourceTree = "<group>"; };
+		28A100000000000000000008 = { isa = PBXBuildFile; fileRef = 28A100000000000000000007; };
+		31C100000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "CLILink.swift"; sourceTree = "<group>"; };
+		31C100000000000000000002 = { isa = PBXBuildFile; fileRef = 31C100000000000000000001; };
+		31C100000000000000000003 = { isa = PBXBuildFile; fileRef = 31C100000000000000000001; };
+		28A200000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "MyList.swift"; sourceTree = "<group>"; };
+		28A200000000000000000002 = { isa = PBXBuildFile; fileRef = 28A200000000000000000001; };
+		28A300000000000000000001 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "PeerScan.swift"; sourceTree = "<group>"; };
+		28A300000000000000000002 = { isa = PBXBuildFile; fileRef = 28A300000000000000000001; };
+		28A300000000000000000003 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "PeerHTTP.swift"; sourceTree = "<group>"; };
+		28A300000000000000000004 = { isa = PBXBuildFile; fileRef = 28A300000000000000000003; };
+		28A300000000000000000005 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "MachineStore.swift"; sourceTree = "<group>"; };
+		28A300000000000000000006 = { isa = PBXBuildFile; fileRef = 28A300000000000000000005; };
+		28A300000000000000000007 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "RemoteMachines.swift"; sourceTree = "<group>"; };
+		28A300000000000000000008 = { isa = PBXBuildFile; fileRef = 28A300000000000000000007; };
+		28A300000000000000000009 = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "PairedMachines.swift"; sourceTree = "<group>"; };
+		28A30000000000000000000A = { isa = PBXBuildFile; fileRef = 28A300000000000000000009; };
+		28A30000000000000000000B = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "RemoteMachinesSection.swift"; sourceTree = "<group>"; };
+		28A30000000000000000000C = { isa = PBXBuildFile; fileRef = 28A30000000000000000000B; };
+		28A30000000000000000000D = { isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "MachinesSettingsPage.swift"; sourceTree = "<group>"; };
+		28A30000000000000000000E = { isa = PBXBuildFile; fileRef = 28A30000000000000000000D; };
+		5E5E0000000000000000000A = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000009; };
+		5E5E00000000000000000008 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000007; };
+		5E5E00000000000000000006 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000005; };
+		5E5E00000000000000000004 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000003; };
+		5E5E00000000000000000002 = { isa = PBXBuildFile; fileRef = 5E5E00000000000000000001; };
+		D15C0E000000000000000012 = { isa = PBXBuildFile; fileRef = D15C0E000000000000000001; };
+		D15C0E000000000000000013 = { isa = PBXBuildFile; fileRef = D15C0E000000000000000002; };
+		D15C0E000000000000000014 = { isa = PBXBuildFile; fileRef = D15C0E000000000000000003; settings = { ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		D15C0E000000000000000015 = { isa = PBXBuildFile; fileRef = D15C0E000000000000000004; };
+		20739074DBFEFDFC23269DAC = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceManifest.swift";
+			sourceTree = "<group>";
+		};
+		A38E317275C612991CC4CD35 = {
+			isa = PBXBuildFile;
+			fileRef = 20739074DBFEFDFC23269DAC;
+		};
+		06BF0CEE46B2F4DCD83B399D = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceProcesses.swift";
+			sourceTree = "<group>";
+		};
+		5FD47930F9ED4D1CB1E4B59D = {
+			isa = PBXBuildFile;
+			fileRef = 06BF0CEE46B2F4DCD83B399D;
+		};
+		75850AFDACD7EE174C980C23 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesAppDelegate.swift";
+			sourceTree = "<group>";
+		};
+		F9E418FD2963504A55FFA475 = {
+			isa = PBXBuildFile;
+			fileRef = 75850AFDACD7EE174C980C23;
+		};
+		0B16123190BA10F32672F671 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesAppState.swift";
+			sourceTree = "<group>";
+		};
+		382A41A2E63C0ED57887FE42 = {
+			isa = PBXBuildFile;
+			fileRef = 0B16123190BA10F32672F671;
+		};
+		C00C00C00C00C00C00C00C01 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "CooperativeServiceState.swift";
+			sourceTree = "<group>";
+		};
+		C00C00C00C00C00C00C00C02 = {
+			isa = PBXBuildFile;
+			fileRef = C00C00C00C00C00C00C00C01;
+		};
+		1D7951026FB4F4A4F4AD8878 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesPopover.swift";
+			sourceTree = "<group>";
+		};
+		440F195C74CDBE268C9E82BA = {
+			isa = PBXBuildFile;
+			fileRef = 1D7951026FB4F4A4F4AD8878;
+		};
+		54ACE29E453EDA98D74A5E51 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesSection.swift";
+			sourceTree = "<group>";
+		};
+		D7C9818C03EC8D670ABED061 = {
+			isa = PBXBuildFile;
+			fileRef = 54ACE29E453EDA98D74A5E51;
+		};
+		1812B89AF2882EDBFB3F1034 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "main.swift";
+			sourceTree = "<group>";
+		};
+		C6B83B984373E76943C7DC8A = {
+			isa = PBXBuildFile;
+			fileRef = 1812B89AF2882EDBFB3F1034;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA01 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceFormModel.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB01 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA01;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA02 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServiceFormView.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB02 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA02;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA03 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "LoginItem.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB03 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA03;
+		};
+F0F0F0F0F0F0F0F0F0F0FA05 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "WidgetSharedStore.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FA0A = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "AgentInstruction.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB0A = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA0A;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA09 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "MainWindow.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB09 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA09;
+		};
+		F0F0F0F0F0F0F0F0F0F0FB05 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA05;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA06 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "ServicesHubWidget.swift";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FB06 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA06;
+		};
+		F0F0F0F0F0F0F0F0F0F0FB07 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA05;
+		};
+		F0F0F0F0F0F0F0F0F0F0FA07 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.plist.xml";
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		F0F0F0F0F0F0F0F0F0F0FA08 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = "ServicesHubWidget.appex";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F0F0F0F0F0F0F0F0F0F0FB08 = {
+			isa = PBXBuildFile;
+			fileRef = F0F0F0F0F0F0F0F0F0F0FA08;
+		};
+		F0F0F0F0F0F0F0F0F0F00511 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0F0F0F0F0F0F0F0F0F0FB06,
+				F0F0F0F0F0F0F0F0F0F0FB07,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0F0F0F0F0F0F0F0F0F00512 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0F0F0F0F0F0F0F0F0F00513 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F11F00000000000000000006,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0F0F0F0F0F0F0F0F0F00514 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F0F0F0F0F0F0F0F0F0F0FB08,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0F0F0F0F0F0F0F0F0F00515 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ServicesHubWidget;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.servicesapp.widget";
+				PRODUCT_MODULE_NAME = ServicesHubWidget;
+				INFOPLIST_FILE = "Sources/ServicesHubWidget/Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = "1.3.19";
+				CURRENT_PROJECT_VERSION = "1.3.19";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing";
+				DEVELOPMENT_TEAM = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_APP_SANDBOX = NO;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				ARCHS = "arm64 x86_64";
+				SDKROOT = macosx;
+				SWIFT_VERSION = "5.0";
+				SKIP_INSTALL = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					DEBUG,
+					"$(inherited)",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+			};
+			name = Debug;
+		};
+		F0F0F0F0F0F0F0F0F0F00516 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ServicesHubWidget;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.servicesapp.widget";
+				PRODUCT_MODULE_NAME = ServicesHubWidget;
+				INFOPLIST_FILE = "Sources/ServicesHubWidget/Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = "1.3.19";
+				CURRENT_PROJECT_VERSION = "1.3.19";
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing";
+				DEVELOPMENT_TEAM = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_APP_SANDBOX = NO;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				ARCHS = "arm64 x86_64";
+				SDKROOT = macosx;
+				SWIFT_VERSION = "5.0";
+				SKIP_INSTALL = YES;
+				COMBINE_HIDPI_IMAGES = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../../../Frameworks",
+				);
+			};
+			name = Release;
+		};
+		F0F0F0F0F0F0F0F0F0F00517 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0F0F0F0F0F0F0F0F0F00515,
+				F0F0F0F0F0F0F0F0F0F00516,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0F0F0F0F0F0F0F0F0F00518 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0F0F0F0F0F0F0F0F0F00517;
+			buildPhases = (
+				F0F0F0F0F0F0F0F0F0F00511,
+				F0F0F0F0F0F0F0F0F0F00512,
+				F0F0F0F0F0F0F0F0F0F00513,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ServicesHubWidget;
+			productName = ServicesHubWidget;
+			productReference = F0F0F0F0F0F0F0F0F0F0FA08;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F0F0F0F0F0F0F0F0F0F00519 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595;
+			proxyType = 1;
+			remoteGlobalIDString = F0F0F0F0F0F0F0F0F0F00518;
+			remoteInfo = ServicesHubWidget;
+		};
+		F0F0F0F0F0F0F0F0F0F0051A = {
+			isa = PBXTargetDependency;
+			target = F0F0F0F0F0F0F0F0F0F00518;
+			targetProxy = F0F0F0F0F0F0F0F0F0F00519;
+		};
+		F0F0F0F0F0F0F0F0F0F0051B = {
+			isa = PBXGroup;
+			children = (
+				F0F0F0F0F0F0F0F0F0F0FA06,
+				F0F0F0F0F0F0F0F0F0F0FA07,
+			);
+			path = "Sources/ServicesHubWidget";
+			sourceTree = "<group>";
+		};
+		8E114EA1EE430EE0F7CC8BA7 = {
+			isa = PBXFileReference;
+			lastKnownFileType = "image.icns";
+			path = "ServicesHubCRT.icns";
+			sourceTree = "<group>";
+		};
+		976F81A735E78C46EF81536F = {
+			isa = PBXBuildFile;
+			fileRef = 8E114EA1EE430EE0F7CC8BA7;
+		};
+		13EBF53C97796A7B6D8673EB = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.plist.xml";
+			path = "Info-Services.plist";
+			sourceTree = "<group>";
+		};
+		F5BF48AA40CAD7891EB709FC = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "ServicesHub.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		12E09CC1070E7F0A69CAD6EC = {
+			isa = PBXGroup;
+			children = (
+				255E8A08F5ABFB2B90A64888,
+				C11C00000000000000000001,
+				C11C00000000000000000002,
+				C11C00000000000000000003,
+				C11C00000000000000000004,
+				C11C00000000000000000005,
+				C11C00000000000000000008,
+				C11C00000000000000000006,
+				AA868FEDD559129B66D86292,
+				D15C0E000000000000000001,
+				D15C0E000000000000000002,
+				D15C0E000000000000000004,
+				5E5E0000000000000000000D,
+				5E5E0000000000000000000B,
+				5E5E0000000000000000000F,
+				5E5E00000000000000000011,
+				5E5E00000000000000000013,
+				28A100000000000000000001,
+				28A100000000000000000004,
+				28A100000000000000000007,
+				31C100000000000000000001,
+				28A200000000000000000001,
+				28A300000000000000000001,
+				28A300000000000000000003,
+				28A300000000000000000005,
+				28A300000000000000000007,
+				28A300000000000000000009,
+				28A30000000000000000000B,
+				28A30000000000000000000D,
+				5E5E00000000000000000009,
+				5E5E00000000000000000007,
+				5E5E00000000000000000005,
+				5E5E00000000000000000003,
+				5E5E00000000000000000001,
+				20739074DBFEFDFC23269DAC,
+				06BF0CEE46B2F4DCD83B399D,
+				75850AFDACD7EE174C980C23,
+				0B16123190BA10F32672F671,
+				C00C00C00C00C00C00C00C01,
+				1D7951026FB4F4A4F4AD8878,
+				54ACE29E453EDA98D74A5E51,
+				1812B89AF2882EDBFB3F1034,
+				F0F0F0F0F0F0F0F0F0F0FA01,
+				F0F0F0F0F0F0F0F0F0F0FA02,
+				F0F0F0F0F0F0F0F0F0F0FA03,
+				F0F0F0F0F0F0F0F0F0F0FA05,
+				F0F0F0F0F0F0F0F0F0F0FA09,
+				F0F0F0F0F0F0F0F0F0F0FA0A,
+				F11F00000000000000000004,
+			);
+			path = "Sources/ServicesHub";
+			sourceTree = "<group>";
+		};
+		5C8D7B618536F8ADC7C5AB00 = {
+			isa = PBXGroup;
+			children = (
+				8E114EA1EE430EE0F7CC8BA7,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E0E1D7F7483D8E6CC29D8106 = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC,
+				F0F0F0F0F0F0F0F0F0F0FA08,
+				D15C0E000000000000000003,
+				C11C00000000000000000007,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7CB4F5C86BC1495BE5275A82 = {
+			isa = PBXGroup;
+			children = (
+				12E09CC1070E7F0A69CAD6EC,
+				7E7E00000000000000000026,
+				F0F0F0F0F0F0F0F0F0F0051B,
+				5C8D7B618536F8ADC7C5AB00,
+				13EBF53C97796A7B6D8673EB,
+				E0E1D7F7483D8E6CC29D8106,
+			);
+			sourceTree = "<group>";
+		};
+		77D28C97D4EFB8FA7E431B10 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				21F34D5102F0C1F588ED36A2,
+				C11C00000000000000000015,
+				C11C00000000000000000016,
+				C11C00000000000000000017,
+				C11C00000000000000000018,
+				C11C00000000000000000019,
+				C11C0000000000000000001A,
+				D648194D792F036F5AB32FAD,
+				D15C0E000000000000000011,
+				D15C0E000000000000000015,
+				5E5E0000000000000000000E,
+				5E5E0000000000000000000C,
+				5E5E00000000000000000010,
+				5E5E00000000000000000012,
+				5E5E00000000000000000014,
+				28A100000000000000000002,
+				28A100000000000000000005,
+				28A100000000000000000008,
+				31C100000000000000000002,
+				28A200000000000000000002,
+				28A300000000000000000002,
+				28A300000000000000000004,
+				28A300000000000000000006,
+				28A300000000000000000008,
+				28A30000000000000000000A,
+				28A30000000000000000000C,
+				28A30000000000000000000E,
+				5E5E0000000000000000000A,
+				5E5E00000000000000000008,
+				5E5E00000000000000000006,
+				5E5E00000000000000000004,
+				5E5E00000000000000000002,
+				A38E317275C612991CC4CD35,
+				5FD47930F9ED4D1CB1E4B59D,
+				F9E418FD2963504A55FFA475,
+				382A41A2E63C0ED57887FE42,
+				C00C00C00C00C00C00C00C02,
+				440F195C74CDBE268C9E82BA,
+				D7C9818C03EC8D670ABED061,
+				C6B83B984373E76943C7DC8A,
+				F0F0F0F0F0F0F0F0F0F0FB01,
+				F0F0F0F0F0F0F0F0F0F0FB02,
+				F0F0F0F0F0F0F0F0F0F0FB03,
+				F0F0F0F0F0F0F0F0F0F0FB05,
+				F0F0F0F0F0F0F0F0F0F0FB09,
+				F0F0F0F0F0F0F0F0F0F0FB0A,
+				7E7E00000000000000000002,
+				7E7E00000000000000000004,
+				7E7E00000000000000000006,
+				7E7E00000000000000000008,
+				7E7E0000000000000000002A,
+				7E7E0000000000000000000A,
+				7E7E0000000000000000000C,
+				7E7E0000000000000000000E,
+				7E7E00000000000000000010,
+				7E7E00000000000000000012,
+				7E7E00000000000000000014,
+				7E7E00000000000000000028,
+				7E7E00000000000000000016,
+				7E7E00000000000000000018,
+				7E7E0000000000000000001A,
+				7E7E0000000000000000001C,
+				7E7E0000000000000000001E,
+				7E7E00000000000000000020,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46CDC4CDB43E086B85035267 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		900FCFD7923E3F7D03EF975B = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				976F81A735E78C46EF81536F,
+				F11F00000000000000000005,
+				7E7E00000000000000000022,
+				7E7E00000000000000000024,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D15C0E000000000000000021 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (D15C0E000000000000000012, D15C0E000000000000000013, 28A100000000000000000003, 28A100000000000000000006, ); runOnlyForDeploymentPostprocessing = 0; };
+		D15C0E000000000000000022 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D15C0E000000000000000023 = { isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = "Contents/Helpers"; dstSubfolderSpec = 1; files = (D15C0E000000000000000014, ); name = "Embed Dashboard Discovery Bridge"; runOnlyForDeploymentPostprocessing = 0; };
+		D15C0E000000000000000024 = { isa = PBXContainerItemProxy; containerPortal = 46F86FAA6BBF9AC94A7E4595; proxyType = 1; remoteGlobalIDString = D15C0E000000000000000031; remoteInfo = ServicesHubDiscoveryBridge; };
+		D15C0E000000000000000025 = { isa = PBXTargetDependency; target = D15C0E000000000000000031; targetProxy = D15C0E000000000000000024; };
+		D15C0E000000000000000026 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = ServicesHubDiscoveryBridge; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing"; "CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing"; DEVELOPMENT_TEAM = ""; MACOSX_DEPLOYMENT_TARGET = "14.0"; ARCHS = "arm64 x86_64"; SDKROOT = macosx; SWIFT_VERSION = "5.0"; SKIP_INSTALL = YES; }; name = Debug; };
+		D15C0E000000000000000027 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = ServicesHubDiscoveryBridge; CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing"; "CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing"; DEVELOPMENT_TEAM = ""; MACOSX_DEPLOYMENT_TARGET = "14.0"; ARCHS = "arm64 x86_64"; SDKROOT = macosx; SWIFT_VERSION = "5.0"; SKIP_INSTALL = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		D15C0E000000000000000028 = { isa = XCConfigurationList; buildConfigurations = (D15C0E000000000000000026, D15C0E000000000000000027, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D15C0E000000000000000031 = { isa = PBXNativeTarget; buildConfigurationList = D15C0E000000000000000028; buildPhases = (D15C0E000000000000000021, D15C0E000000000000000022, ); buildRules = (); dependencies = (); name = ServicesHubDiscoveryBridge; productName = ServicesHubDiscoveryBridge; productReference = D15C0E000000000000000003; productType = "com.apple.product-type.tool"; };
+		F4C01A6AA87424E68EA69056 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				ARCHS = "arm64 x86_64";
+				SDKROOT = macosx;
+				SWIFT_VERSION = "5.0";
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				ENABLE_NS_ASSERTIONS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = (
+					DEBUG,
+					"$(inherited)",
+				);
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		24B8682A8358D98863379A46 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+				ARCHS = "arm64 x86_64";
+				SDKROOT = macosx;
+				SWIFT_VERSION = "5.0";
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = "non-global";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		BBF7BB6DAF8A88746736E833 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ServicesHub;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.servicesapp";
+				PRODUCT_MODULE_NAME = ServicesHub;
+				INFOPLIST_FILE = "Info-Services.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing";
+				DEVELOPMENT_TEAM = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = "1.3.19";
+				CURRENT_PROJECT_VERSION = "1.3.19";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+			};
+			name = Debug;
+		};
+		8EC75394E8C187B0AB0EA91A = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = ServicesHub;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.local.servicesapp";
+				PRODUCT_MODULE_NAME = ServicesHub;
+				INFOPLIST_FILE = "Info-Services.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "VoiceHub Local Code Signing";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "VoiceHub Local Code Signing";
+				DEVELOPMENT_TEAM = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = "1.3.19";
+				CURRENT_PROJECT_VERSION = "1.3.19";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+			};
+			name = Release;
+		};
+		6274E0C0E588DD8101015FC3 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4C01A6AA87424E68EA69056,
+				24B8682A8358D98863379A46,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD7B903BF5B76A92FBB9FF44 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBF7BB6DAF8A88746736E833,
+				8EC75394E8C187B0AB0EA91A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		42AEFBAE01D2DFD981F7DA7D = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD7B903BF5B76A92FBB9FF44;
+			buildPhases = (
+				77D28C97D4EFB8FA7E431B10,
+				46CDC4CDB43E086B85035267,
+				900FCFD7923E3F7D03EF975B,
+				F0F0F0F0F0F0F0F0F0F00514,
+				D15C0E000000000000000023,
+				C11C0000000000000000002B,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F0F0F0F0F0F0F0F0F0F0051A,
+				D15C0E000000000000000025,
+				C11C0000000000000000002D,
+			);
+			name = "Services Hub";
+			productName = "Services Hub";
+			productReference = F5BF48AA40CAD7891EB709FC;
+			productType = "com.apple.product-type.application";
+		};
+		46F86FAA6BBF9AC94A7E4595 = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = "26.5";
+					};
+					F0F0F0F0F0F0F0F0F0F00518 = {
+						CreatedOnToolsVersion = "26.5";
+					};
+					D15C0E000000000000000031 = {
+						CreatedOnToolsVersion = "26.5";
+					};
+				};
+			};
+			buildConfigurationList = 6274E0C0E588DD8101015FC3;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				Base,
+			);
+			mainGroup = 7CB4F5C86BC1495BE5275A82;
+			productRefGroup = E0E1D7F7483D8E6CC29D8106;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+				F0F0F0F0F0F0F0F0F0F00518,
+				D15C0E000000000000000031,
+				C11C00000000000000000033,
+			);
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

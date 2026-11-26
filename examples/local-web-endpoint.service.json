@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "com.example.sample-web-endpoint",
+  "name": "Sample Local Web Endpoint",
+  "category": "Servers",
+  "cwd": "~/path/to/static/site",
+  "command": "/usr/bin/python3",
+  "args": ["-m", "http.server", "8000", "--bind", "127.0.0.1"],
+  "mode": "supervised",
+  "restart": "on-failure",
+  "stop": { "strategy": "sigterm", "timeout_seconds": 10 },
+  "healthcheck": {
+    "type": "http",
+    "url": "http://127.0.0.1:8000/",
+    "expect_status": 200,
+    "interval_seconds": 5,
+    "timeout_seconds": 2,
+    "start_period_seconds": 10
+  }
+}

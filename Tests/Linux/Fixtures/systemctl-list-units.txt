@@ -1,0 +1,7 @@
+backup-sync.service                loaded active running Nightly backup sync
+dashboards.service                 loaded active running Team dashboards
+gateway-relay.service              loaded active running Message relay
+pipewire.service                   loaded active running PipeWire Multimedia Service
+tg-bot.service                     loaded active running Telegram Bot API
+org.gnome.SettingsDaemon.Power.service loaded active running GNOME power management service
+not-a-service.timer                loaded active waiting Some timer

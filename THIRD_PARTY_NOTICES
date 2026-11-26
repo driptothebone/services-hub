@@ -1,0 +1,23 @@
+Services Hub third-party notices
+================================
+
+This project uses Apple-provided macOS frameworks (AppKit, SwiftUI, WidgetKit,
+Network, Security, and ServiceManagement) as part of the macOS SDK. Their use is
+governed by Apple's applicable SDK and platform license terms.
+
+Press Start 2P (font)
+---------------------
+
+The vendored tic-tools theme kit (`Sources/TicToolsTheme/`) bundles the Press
+Start 2P font (`Sources/TicToolsTheme/Resources/PressStart2P-Regular.ttf`) for
+the Retro CRT theme's pixel headings and wordmark. It is copied into the app's
+Resources unmodified.
+
+Copyright 2012 The Press Start 2P Project Authors, with Reserved Font Name
+"Press Start 2P". Licensed under the SIL Open Font License, Version 1.1. The full
+licence text ships beside the font as
+`Sources/TicToolsTheme/Resources/PressStart2P-OFL.txt` (and in the app bundle's
+Resources) and is available at https://openfontlicense.org.
+
+The theme kit itself is tic-tools code under the same MIT licence as this app.
+No other third-party source or package dependency is distributed in this release.

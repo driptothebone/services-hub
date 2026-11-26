@@ -1,0 +1,11 @@
+Services Hub installation
+=========================
+
+1. Drag "Services Hub.app" to the Applications folder alias in this disk image.
+2. Eject the disk image, then open Services Hub from Applications.
+
+This local disk image is NOT notarized. If macOS blocks a local build you made yourself, use System Settings → Privacy & Security → Open Anyway. Stop if macOS says the app is damaged or harmful.
+
+The GitHub release is Developer ID signed and notarized. Click Open on the usual first-open prompt. If blocked, see https://github.com/driptothebone/services-hub#first-open-troubleshooting to compare the release checksum. Use Open Anyway only if it matches and macOS merely says it cannot verify the app.
+
+Services Hub requires macOS 14 or later. It observes services by default. It does not start or stop a service unless you trust its manifest, enable control, and give it a start or stop request.

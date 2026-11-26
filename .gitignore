@@ -1,0 +1,51 @@
+# Existing Services Hub rules (preserved).
+.bounded-output/
+.bounded-cache/
+.build/
+.xcbuild/
+.xcbuild-public-release/
+dist/
+*.dmg
+.DS_Store
+.claude/settings.local.json
+
+# Xcode per-user state (commit project.pbxproj + xcshareddata/xcschemes only)
+xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+
+# tic-tools base — generated output, local state and secrets: never in Git.
+# Private-but-versioned notes belong outside the export allowlist, not here.
+.build/
+.xcbuild*/
+build/
+dist/
+DerivedData/
+.bounded-output/
+.bounded-cache/
+*.app
+*.dmg
+*.zip
+*.xcarchive
+.cache/
+node_modules/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+*.log
+*.local.json
+.claude/settings.local.json
+worktrees/
+.claude/worktrees/
+
+# Services Hub extras: disposable native test outputs and Python test caches.
+*.dSYM/
+.pytest_cache/
+.coverage
