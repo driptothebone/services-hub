@@ -9,7 +9,7 @@ python3 scripts/bounded_build.py run
 Run from the repository root. This is build-only: no install, launch, publication,
 credential change, shared-service change or cleanup scheduler. The existing raw
 build scripts remain low-level escape hatches, not session-default entry points.
-They have the same 30 GiB warning and 20 GiB hard start floor. For a build without the local signing certificate, use the [ad-hoc Xcode command](../README.md#build-from-source-on-macos).
+They have the same 30 GiB warning and 20 GiB hard start floor. For a build without the local signing certificate, use the [ad-hoc Xcode command](../README.md#build-from-source).
 
 ## Identity and ownership
 
