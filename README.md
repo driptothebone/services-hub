@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="docs/images/services-hub-header.png" width="532" alt="Services Hub" />
+  <img src="docs/images/services-hub-header.png" width="532" alt="services-hub" />
   <p><strong>See and manage your local servers, bots and background processes from one Mac window.</strong></p>
   <a href="https://github.com/driptothebone/services-hub/releases/latest">Download for macOS</a> · <a href="docs/CLI.md">Command line</a> · <a href="LICENSE">License</a>
-  <p><sub>Part of the <strong>tic-tools</strong> suite: Visualizer · Voice Hub · Snippet Bar · Services Hub</sub></p>
+  <p><sub>Part of the <strong>tic-tools</strong> suite: visualizer · voice-hub · snippet-bar · services-hub</sub></p>
 </div>
 
-Services Hub is a macOS app for observing and managing your servers, bots, and
+services-hub is a macOS app for observing and managing your servers, bots, and
 daemons. Its primary surface is a management window, with an optional menu-bar
 popover for quick controls and a WidgetKit extension for desktop status.
 
 It ships with **zero built-in managed services**. Each service is a user-defined JSON
 manifest. **All items are observe-only by default.** Trust its exact contents, then
-explicitly opt that item into control before Services Hub can start or stop it.
+explicitly opt that item into control before services-hub can start or stop it.
 
 There is no Linux desktop app yet. See [Linux](#linux) for what runs there.
 
@@ -21,8 +21,8 @@ There is no Linux desktop app yet. See [Linux](#linux) for what runs there.
 
 | Retro CRT — default | Standard — opt-in |
 |---|---|
-| <img src="docs/images/services-hub-retro-dashboard.png" width="420" alt="Services Hub dashboard in the Retro CRT theme" /> | <img src="docs/images/services-hub-standard-dashboard.png" width="420" alt="Services Hub dashboard in the Standard theme" /> |
-| <img src="docs/images/services-hub-retro-popover.png" width="260" alt="Services Hub Retro CRT popover with rectangular Settings gear and grey Dashboard and Quit footer" /> | <img src="docs/images/services-hub-standard-popover.png" width="260" alt="Services Hub Standard popover with rectangular Settings gear and grey Dashboard and Quit footer" /> |
+| <img src="docs/images/services-hub-retro-dashboard.png" width="420" alt="services-hub dashboard in the Retro CRT theme" /> | <img src="docs/images/services-hub-standard-dashboard.png" width="420" alt="services-hub dashboard in the Standard theme" /> |
+| <img src="docs/images/services-hub-retro-popover.png" width="260" alt="services-hub Retro CRT popover with rectangular Settings gear and grey Dashboard and Quit footer" /> | <img src="docs/images/services-hub-standard-popover.png" width="260" alt="services-hub Standard popover with rectangular Settings gear and grey Dashboard and Quit footer" /> |
 
 Screenshots use sample services, not a real machine.
 
@@ -30,7 +30,7 @@ Screenshots use sample services, not a real machine.
 
 1. Download **`Services-Hub-1.3.19.dmg`** from [GitHub Releases](https://github.com/driptothebone/services-hub/releases/latest).
 2. Open the disk image, drag **Services Hub.app** to **Applications**, then eject the image.
-3. Open Services Hub from Applications. The release is Developer ID signed and notarized by Apple. If macOS shows its usual first-open confirmation, click **Open**. If it blocks the app instead, see [First-open troubleshooting](#first-open-troubleshooting).
+3. Open **Services Hub.app** from Applications. The release is Developer ID signed and notarized by Apple. If macOS shows its usual first-open confirmation, click **Open**. If it blocks the app instead, see [First-open troubleshooting](#first-open-troubleshooting).
 4. The Dashboard shows local discoveries without controlling them. If the window is closed, click the menu-bar icon and choose **Dashboard**. To keep watching a particular service, choose **Scan for Services → Scan → Add**.
 
 The GitHub download runs on macOS 14 or later on Apple Silicon and Intel.
@@ -41,7 +41,7 @@ If macOS blocks the GitHub release, run `shasum -a 256 Services-Hub-1.3.19.dmg` 
 
 ## How to use it
 
-### Make a service managed by Services Hub
+### Make a service managed by services-hub
 
 1. Open the menu-bar icon, then **Dashboard**. Choose **Scan for Services → Scan →
    Add** to watch an existing service, **Add Service** to fill in a service form,
@@ -109,7 +109,7 @@ agents. Service names, manifest fields, commands and paths are not translated.
   Services Hub to turn this on and off** grants permission per manifest generation.
 - Opted-in **supervised** services persist wanted state and use exponential respawn
   backoff with a five-retry ceiling. **Cooperative** controls are one-shot requests.
-- Stop signals only a Services Hub launch with a persisted PID and matching kernel
+- Stop signals only a services-hub launch with a persisted PID and matching kernel
   start identity. It never adopts a port, pgrep match or external PID file to kill.
 - Health is not ownership: an unrelated TCP/HTTP listener appears as **port in use
   by another process / unknown**. A live owned child is never spawned twice merely
@@ -156,7 +156,7 @@ command strings, and leave external manifests untrusted until you review them.
 
 ## Privacy
 
-Services Hub has no account system, advertising, analytics, telemetry or automatic crash reporting. It does not send service manifests, process scans, logs, preferences or Keychain values to the developer. See [PRIVACY.md](PRIVACY.md) for what it reads, stores and shares.
+services-hub has no account system, advertising, analytics, telemetry or automatic crash reporting. It does not send service manifests, process scans, logs, preferences or Keychain values to the developer. See [PRIVACY.md](PRIVACY.md) for what it reads, stores and shares.
 
 ## Use it from the command line or with an agent
 
@@ -168,7 +168,7 @@ scan result read-only), `hide`/`unhide`, `rename`, `favorite`, monitoring-only
 (the editor's Keychain secrets; the value comes from stdin, never an argument), `control <id> on --yes` /
 `off` (managed opt-in), `start` / `stop`, every setting, `open` and `quit`.
 **The CLI is on by default:** at first launch the app links it as
-`~/.local/bin/services-hub` (only where that path is free or already a Services Hub
+`~/.local/bin/services-hub` (only where that path is free or already a services-hub
 link, never over someone else's file). Settings › Agents shows the link and whether
 your terminal's `PATH` has `~/.local/bin`, with Remove (remembered) and Reinstall;
 `services-hub cli status|install|remove` does the same from a terminal.
@@ -182,7 +182,7 @@ return JSON and never launch the app. See [CLI reference](docs/CLI.md) for the c
 
 ## Linux
 
-There is no Linux desktop app yet. On Linux, the `services-hub` command, built from source, scans local services and systemd user units. It can share read-only results with a paired Mac and never starts or stops anything. Setup is in [Services Hub on Linux](docs/LINUX.md).
+There is no Linux desktop app yet. On Linux, the `services-hub` command, built from source, scans local services and systemd user units. It can share read-only results with a paired Mac and never starts or stops anything. Setup is in [services-hub on Linux](docs/LINUX.md).
 
 ## Build from source
 
