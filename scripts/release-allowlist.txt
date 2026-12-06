@@ -11,8 +11,10 @@
 # scripts/tests/test_agents_docs.py checks AGENTS.md, so it is withheld with it.
 # The external privacy denylist is NEVER part of this list or the exported tree.
 
+.github/ISSUE_TEMPLATE/task.md
 .github/workflows/ci.yml
 .gitignore
+CONTRIBUTING.md
 Info-Services.plist
 INSTALL.txt
 LICENSE
