@@ -46,6 +46,7 @@ worktrees/
 .claude/worktrees/
 
 # Services Hub extras: disposable native test outputs and Python test caches.
+/.ci-derived-data/
 *.dSYM/
 .pytest_cache/
 .coverage
