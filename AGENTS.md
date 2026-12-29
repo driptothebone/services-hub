@@ -22,10 +22,15 @@ The person you work with often reads on a phone, between other things, with no c
 Only for computers that have the command `machines`. Skip this anywhere else.
 
 - **Heavy build on the Mac mini** (Xcode, Swift, signing): put `mac-run --disk N --` in front. N is how many GB it needs while building. Builds run one after the other. When it refuses because the disk is too full, remove only this project's own old build output, and only as the managed build rule below allows.
-- While it waits, let it wait: use a long timeout or run it in the background. Never go around it because it is busy.
-- **Heavy command on a Linux computer** (keeps several cores busy for more than half a minute: builds, full test runs, renders): run `machines setup` there first and put the load balancer command it names in front.
+- **Heavy command on a Linux computer** (keeps several cores busy for more than half a minute: builds, full test runs, renders): run `machines setup` there first and put the load balancer command it names in front, with `--cores N`. It runs on the freer computer, or waits until one is free. The results land where you started it.
+- N is how many cores it will really use. Limit the command to the same number, for example `-j N`.
+- Add `--here` when it needs a server, database, container or screen on this machine, and `--project <name>` when starting it over SSH outside a T3 thread.
+- Run heavy commands in the background or with a long timeout. When the load balancer says there is no room soon, tell the owner in this thread what takes the room and ask what to do, then carry on with work that needs no heavy command.
+- If nobody answers, leave the job in the queue. Never go around the load balancer or `mac-run`, stop someone else's job, or change the priority (`machines priority` is read-only for agents; only the owner changes it).
 - **Need a simulator, phone, engine, model or other big tool?** Run `machines <name>` before you install one. It says which computer has it and how busy that is. "Unknown" or "not on the list" means ask the owner.
 - A program seems frozen on a Linux computer? The heat guard may have stopped it. `machines setup` names the command that shows this. Only the owner releases it.
+- A computer seems slow, hot or full? `machines health` shows what the owner's app shows, `machines health 6` the last 6 hours too.
+- `machines macbook on` lets agents use the laptop, `off` ends it. Only when the owner asks for it.
 - Heavy commands here, all on the Mac mini:
   - Managed build: `mac-run --disk 4 -- python3 scripts/bounded_build.py run`. Its old output is removed only the way [docs/BUILD-STORAGE.md](docs/BUILD-STORAGE.md) says, after the owner approves the exact plan, also when the disk is too full.
   - Ad-hoc Xcode build from the [README](README.md#build-from-source): put `mac-run --disk 10 --` in front of `xcodebuild`.
