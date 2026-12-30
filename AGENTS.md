@@ -1,37 +1,40 @@
 # Instructions for agents
 
-For how work is tracked (issues, labels, pull requests, releases), see [CONTRIBUTING.md](CONTRIBUTING.md).
+Part 1 is for setting up services-hub for a user. Part 2 is for changing the code in this repository.
 
-## In every session
+If `AGENTS.local.md` exists next to this file, read it before you start. It holds private notes for this computer and is never committed. It adds to this file, and wins where the two differ.
 
-The person you work with often reads on a phone, between other things, with no context. They need to see at a glance where the work stands.
+## Part 1 — Set up or use services-hub
 
-- A session works on one GitHub issue. Read the issue, its comments and any linked PR or review first, then do the research you need before proposing anything.
-- Lead with the answer in plain words: what is wrong, what you found, and the fix you recommend, or the one choice you need from them. Leave out file paths, test names and history unless they ask.
-- In an interactive session, make no edits until the person says go.
-- Check a doubt before you raise it. For example, if CI runs the full test suite, green CI on the pushed head already proves the suite passed.
-- Genuinely separate work you find becomes its own issue, not part of this PR.
-- End every reply with exactly one status line, as the very last line:
-  - `✅ PR #N ready to review`: pushed and marked ready for review on GitHub. CI and review run after that; you don't wait for them.
-  - `✅ Nothing left here: <why, in a few words>`: merged, closed or handed off; the session can be closed.
-  - `⏳ Not done: <what is left, in a few words>`
-  - `❓ Waiting on you: <the one question>`
+1. **Install** the release as the [README](README.md#install) describes. If macOS blocks it, follow [First-open troubleshooting](README.md#first-open-troubleshooting). Never disable Gatekeeper or remove quarantine.
+2. **Use the command.** The app links `services-hub` into `~/.local/bin` when it first starts. Try `services-hub status`, `services-hub list`, `services-hub doctor` and `services-hub scan`. Everything the app does has a command: [docs/CLI.md](docs/CLI.md).
+3. **Watching is the default.** Adding a service only observes it. Ask the user before you add one, and show them the exact command it runs.
+4. **Control needs the user's yes, twice:** once for `services-hub trust <id> --yes` and once for `services-hub control <id> on --yes`. Never add `--yes` on your own.
+5. **Secrets** go in through standard input with `services-hub secret`, never as an argument or in a manifest.
 
-## Heavy work and the owner's computers
+How to write a manifest: [docs/EXTENSIBILITY.md](docs/EXTENSIBILITY.md) and the [examples](examples/README.md).
 
-Only for computers that have the command `machines`. Skip this anywhere else.
+## Part 2 — Change the code
 
-- **Heavy build on the Mac mini** (Xcode, Swift, signing): put `mac-run --disk N --` in front. N is how many GB it needs while building. Builds run one after the other. When it refuses because the disk is too full, remove only this project's own old build output, and only as the managed build rule below allows.
-- **Heavy command on a Linux computer** (keeps several cores busy for more than half a minute: builds, full test runs, renders): run `machines setup` there first and put the load balancer command it names in front, with `--cores N`. It runs on the freer computer, or waits until one is free. The results land where you started it.
-- N is how many cores it will really use. Limit the command to the same number, for example `-j N`.
-- Add `--here` when it needs a server, database, container or screen on this machine, and `--project <name>` when starting it over SSH outside a T3 thread.
-- Run heavy commands in the background or with a long timeout. When the load balancer says there is no room soon, tell the owner in this thread what takes the room and ask what to do, then carry on with work that needs no heavy command.
-- If nobody answers, leave the job in the queue. Never go around the load balancer or `mac-run`, stop someone else's job, or change the priority (`machines priority` is read-only for agents; only the owner changes it).
-- **Need a simulator, phone, engine, model or other big tool?** Run `machines <name>` before you install one. It says which computer has it and how busy that is. "Unknown" or "not on the list" means ask the owner.
-- A program seems frozen on a Linux computer? The heat guard may have stopped it. `machines setup` names the command that shows this. Only the owner releases it.
-- A computer seems slow, hot or full? `machines health` shows what the owner's app shows, `machines health 6` the last 6 hours too.
-- `machines macbook on` lets agents use the laptop, `off` ends it. Only when the owner asks for it.
-- Heavy commands here, all on the Mac mini:
-  - Managed build: `mac-run --disk 4 -- python3 scripts/bounded_build.py run`. Its old output is removed only the way [docs/BUILD-STORAGE.md](docs/BUILD-STORAGE.md) says, after the owner approves the exact plan, also when the disk is too full.
-  - Ad-hoc Xcode build from the [README](README.md#build-from-source): put `mac-run --disk 10 --` in front of `xcodebuild`.
-  - Full test runs: `mac-run --disk 10 -- bash scripts/test-cooperative.sh` and `mac-run --disk 10 -- python3 -m unittest discover -s scripts/tests -v`
+Work is tracked in GitHub issues: [CONTRIBUTING.md](CONTRIBUTING.md) covers issues, labels, pull requests and releases. Do not add session logs or progress notes to the repository.
+
+### Where things are
+
+- `Sources/ServicesHub`: the macOS app. `Sources/ServicesHubWidget` is its widget and `Sources/ServicesHubCLI` the command.
+- `Sources/ServicesHubLinux`: the Linux command, see [docs/LINUX.md](docs/LINUX.md).
+- `Tests` and `scripts/tests`: the tests.
+- The Mac app is built from `Services Hub.xcodeproj`, so a new Swift file has to be added there too, and to `scripts/release-allowlist.txt`.
+
+### Build and test
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts/tests
+bash scripts/test-cooperative.sh
+python3 Tests/test_cooperative_wiring.py
+```
+
+To build the app without a private signing certificate, see [Build from source](README.md#build-from-source). [docs/BUILD-STORAGE.md](docs/BUILD-STORAGE.md) covers the managed build: never bypass its low-space refusal, and remove its output only after the owner approves the exact plan.
+
+- Building is not permission to install, replace the installed app, publish or clean up. Ask each time.
+- Tests never start, stop or change the user's real services.
+- Keep the rules in [Safety and ownership](README.md#safety-and-ownership): observe-only by default, no shell strings, and never stop a process services-hub did not start.
